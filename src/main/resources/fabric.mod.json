@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "lemons",
+	"version": "${version}",
+	"name": "Lemons",
+	"description": "First Mod ",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/lemons/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sam.lemon.Lemons"
+		],
+		"fabric-datagen": [
+			"net.sam.lemon.LemonsDataGenerator"
+		],
+		"client": [
+			"net.sam.lemon.LemonsModClient"
+		]
+	},
+	"mixins": [
+		"lemons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.5",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
